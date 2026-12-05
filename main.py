@@ -1,22 +1,21 @@
-while True:
-  try:
-  name = input("Как тебя зовут? ")
-  age = int(input("Сколько тебе лет? ")) 
-    print("Привет,", name) 
-  except ValueError:
-    print("Ошибка") 
-    continue
-    
-  if age < 18:
+name = input("Как тебя зовут? ")
+age = int(input("Сколько тебе лет? "))  
+print("Привет,", name)  
+if age < 18:
     print("Ты ещё несовершеннолетний")
-  else:
-        print("Ты совершеннолетний")
+else:
+    print("Ты совершеннолетний") 
+while True:
     f = input("Как дела? ").lower()
   if f == "хорошо":
-        print("Рад слышать!")
+        print("Рад слышать!") 
   elif f == "плохо":
         print("Жаль")
   elif f == "нормально":
         print("Понятно!")
   else:
-        print("Услышал")
+        print("Услышал") 
+   
+  if f == "exit":
+    print("Выход") 
+    break
