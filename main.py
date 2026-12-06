@@ -13,6 +13,8 @@ while True:
         print("Жаль")
   elif f == "нормально":
         print("Понятно!")
+  elif f == "как меня зовут":
+      print("Тебя зовут,",name)
   else:
         print("Услышал") 
    
